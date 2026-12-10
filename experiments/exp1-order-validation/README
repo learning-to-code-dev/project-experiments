@@ -2,7 +2,7 @@ Experiment 1 - Order Validation
 This program checks if an order can change its status.
 
 How to run
-Open terminal in this folder and type: python main.py
+Open terminal in this folder and type python main.py
 
 Expected and Actual:
 
