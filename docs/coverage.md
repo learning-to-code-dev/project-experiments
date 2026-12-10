@@ -5,7 +5,7 @@ Every row needs at least one experiment. Plan at least two experiments.
 
 | Requirement (client need or rule) | Experiment | Test case(s) |
 |---|---|---|
-| TODO |  |  |
+| New order starts as Placed | 1 | Create new order |
 
 ## Experiments
 | # | Question it answers | Folder |
