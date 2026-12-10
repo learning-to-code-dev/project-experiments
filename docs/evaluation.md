@@ -20,7 +20,7 @@ TODO
 ## What I learned
 - About the language: How to use functions, conditions, lists and dictionaries.
 - What changed in my learning map: I understood better how Python uses indentation and how dictionaries store data.
-- Assumptions that turned out wrong: TODO
+- Assumptions that turned out wrong: I thought checking order statuses would be simple. But I had problems making sure that each action was allowed only for the correct status. I had to change my conditions and test the actions again.
 
 ## Recommendation
 Does the evidence support or reject my original choice? Every claim should trace to a result or a source.
