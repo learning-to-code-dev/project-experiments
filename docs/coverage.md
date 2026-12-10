@@ -10,5 +10,5 @@ Every row needs at least one experiment. Plan at least two experiments.
 ## Experiments
 | # | Question it answers | Folder |
 |---|---|---|
-| 1 | TODO | experiments/ |
-| 2 | TODO | experiments/ |
+| 1 | Can Python check order statuses and stop wrong actions? | experiments/exp1-order-validation/ |
+| 2 | Can Python save order history and add a new status? | experiments/exp2-order-history/ |
