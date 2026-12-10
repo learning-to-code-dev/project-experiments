@@ -27,17 +27,16 @@ Results (due Tue Dec 8)
 
 Code location and how to run: experiments/exp2-order-history/main.py. How to run: python main.py
 
-Actual results next to expected:
+Actual results next to expected: Expected results are listed above. Actual results must be confirmed by running the program.
 
-Errors, sources, surprises:
+Errors, sources, surprises: Were problems saving the order history. I was not sure how to add new information to a list. I tried using append() and tested the program again. After fixing the code, successful changes appeared in the history.
 
 DEBRIEF
 
-What actually happened?
+What actually happened? To be completed after running.
 
-What did you learn?
+What did you learn? How to use a list to save information and how to use append() in Python.
 
-What would you tell another developer so they do not have to rediscover this?
+What would you tell another developer so they do not have to rediscover this? Only save successful changes in history.
 
-What should you try next? Test order history in Experiment 2.
-
+What should you try next? Test more actions and different order statuses.
