@@ -20,4 +20,5 @@ For each cell: what I believe, where I verified it (doc link or a program I ran)
 **One advantage:** Python is easy to read and understand. It has classes, lists, and conditions.
 **One limitation:** Python does not check variable types before running the program.
 **Why this one over the other two:** Python will be easier to learn and use for this project.
-**The strongest argument for the one I did not choose:** C# has static types and enums, which can help prevent some mistakes.
+**The strongest argument for the one I did not choose:** C# has static types and enums, which can help prevent some mistakes. I already learned Java in class. Python was similar because both languages support classes, objects and conditions. 
+But Python has simpler syntax and does not require variable type declarations.
