@@ -11,7 +11,9 @@ For each cell: what I believe, where I verified it (doc link or a program I ran)
 
 | Scenario need | Language 1: Python | Language 2: C# | Language 3: JavaScript |
 |---|---|---|---|
-| Store order status | Uses classes and variables. Easy to understand. | Uses classes and properties. | Uses objects and classes. |                     
+| Store order status | Uses classes and variables. Easy to understand. | Uses classes and properties. | Uses objects and classes. |    
+| Check status | If/else | If/else, enums | If/else | 
+| Save history | Lists | Lists | Arrays | 
                       
 ## My choice
 **Chosen language:** Python.
