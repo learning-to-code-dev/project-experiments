@@ -34,3 +34,5 @@ I still recommend Python. My experiments showed that it can handle the main orde
 ## If I used AI
 (Only if I used AI. Otherwise write "I did not use AI.")
 How much of what I noticed comes from the language, and how much from how well my tool handled it?
+Some of the results came from Python as a programming language, and some came from how I used it in my code. Python made it easier to write conditions, manage order statuses, and store order history. 
+However, the results also depended on how well I designed and tested the program. The experiments showed me that both the programming language and the way the tool is used are important.
