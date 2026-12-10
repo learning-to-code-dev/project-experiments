@@ -6,6 +6,7 @@ Every row needs at least one experiment. Plan at least two experiments.
 | Requirement (client need or rule) | Experiment | Test case(s) |
 |---|---|---|
 | New order starts as Placed | 1 | Create new order |
+| All correct status changes work | 1 | Pay, ship, deliver, cancel, refund |
 
 ## Experiments
 | # | Question it answers | Folder |
