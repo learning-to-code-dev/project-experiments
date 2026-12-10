@@ -18,9 +18,9 @@ How did each of my three candidates handle it? Mark what I tested and what I onl
 TODO
 
 ## What I learned
-- About the language: How to use functions, conditions, lists and dictionaries.
-- What changed in my learning map: I understood better how Python uses indentation and how dictionaries store data.
-- Assumptions that turned out wrong: I thought checking order statuses would be simple. But I had problems making sure that each action was allowed only for the correct status. I had to change my conditions and test the actions again.
+- About the language: I learned how to use functions, conditions, lists and dictionaries. I also learned how Python checks different conditions before changing an order status.
+- What changed in my learning map: I understood better how Python uses dictionaries to store orders and lists to save history. I also compared Python with Java, which I learned in class.
+- Assumptions that turned out wrong: I thought the program would always check orders correctly. But I had problems with some conditions. Sometimes the program could allow a wrong action or save incorrect information in history. I also had an indentation problem in my code. I had to check my code and fix these problems.
 
 ## Recommendation
 Does the evidence support or reject my original choice? Every claim should trace to a result or a source.
