@@ -1,0 +1,14 @@
+Experiment 2 - Order History
+This program saves changes made to orders.
+
+How to run:
+Open terminal in this folder and type python main.py
+
+Expected and Actual
+Test	Expected	Actual
+Pay and ship	History saved	History saved
+Wrong action	Not saved	Not saved
+Return order	Returned	Returned
+Order history	4 entries	4 entries
+Result:
+The program saves successful changes in a list.
