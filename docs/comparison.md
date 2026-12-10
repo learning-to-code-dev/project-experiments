@@ -4,12 +4,12 @@ Compare all three languages against the **same** needs from my scenario.
 
 ## The needs that matter most
 Which client needs or rules of my scenario will test a language the hardest, and why?
-- TODO
+- The most important things are checking order statuses, stop wrong actions, and saving order history. I also need to check if it is easy to add a new status.
 
 ## Comparison
 For each cell: what I believe, where I verified it (doc link or a program I ran), and how sure I am.
 
-| Scenario need | Language 1: TODO | Language 2: TODO | Language 3: TODO |
+| Scenario need | Language 1: Python | Language 2: C# | Language 3: JavaScript |
 |---|---|---|---|
 | TODO |  |  |  |
 
