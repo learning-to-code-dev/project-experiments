@@ -6,8 +6,8 @@ Open terminal in this folder and type: python main.py
 
 Expected and Actual:
 
-Test	Expected	Actual
-Pay order	Paid	Paid
+Test Expected	Actual
+Pay order Paid Paid
 Ship order	Shipped	Shipped
 Deliver order	Delivered	Delivered
 Refund order	Refunded	Refunded
