@@ -34,7 +34,7 @@ def change_status(order, action):
         return
 
     else:
-        print("Action not allowed")
+        print(action, "not allowed for", status)
         return
 
     print(order, orders[order])
