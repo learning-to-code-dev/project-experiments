@@ -17,6 +17,7 @@ Results (due Tue Dec 8)
 Code location and how to run: experiments/exp1-order-validation/main.py and run: python main.py
 Actual results next to expected:
 Errors, sources, surprises:
+
 DEBRIEF
 What actually happened?
 What did you learn?
