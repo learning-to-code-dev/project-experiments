@@ -12,11 +12,10 @@ For each cell: what I believe, where I verified it (doc link or a program I ran)
 | Scenario need | Language 1: Python | Language 2: C# | Language 3: JavaScript |
 |---|---|---|---|
 | Store order status | Uses classes and variables. Easy to understand. | Uses classes and properties. | Uses objects and classes. |
-Uses objects and classes.  Uses objects and classes.
 
 ## My choice
-**Chosen language:** TODO
-**One advantage:** TODO
-**One limitation:** TODO
-**Why this one over the other two:** TODO
-**The strongest argument for the one I did not choose:** TODO
+**Chosen language:** Python.
+**One advantage:** Python is easy to read and understand. It has classes, lists, and conditions.
+**One limitation:** Python does not check variable types before running the program.
+**Why this one over the other two:** Python will be easier to learn and use for this project.
+**The strongest argument for the one I did not choose:** C# has static types and enums, which can help prevent some mistakes.
