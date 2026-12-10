@@ -6,6 +6,7 @@ NOTES
 Use whatever helps: commands, code, errors, screenshots, links, observations, questions, diagrams, "this was weird," or things you want to remember.
 
  I had an indentation error in my code. I also needed to check that rejected actions were not saved in history. I fixed the code and ran the program again. After that, the history worked correctly.
+ I was not sure how to connect the order history with different orders. I also wanted to make sure that each order had its own history. I tested different orders to understand how lists and dictionaries work together.
 
 Plan (due Thu Dec 3)
 
@@ -36,7 +37,7 @@ Program showed an IndentationError. It was a problem with the spaces in my code.
 
 DEBRIEF
 
-What actually happened? To be completed after running.
+What actually happened? Were problems saving order changes in the history. I also had an indentation error. I fixed the code and tested it again. In the end, the program saved successful actions and did not save rejected actions. It also worked with different orders.
 
 What did you learn? How to use a list to save information and how to use append() in Python.
 
