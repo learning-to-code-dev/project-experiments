@@ -12,6 +12,7 @@ For each cell: what I believe, where I verified it (doc link or a program I ran)
 | Scenario need | Language 1: Python | Language 2: C# | Language 3: JavaScript |
 |---|---|---|---|
 | Store order status | Uses classes and variables. Easy to understand. | Uses classes and properties. | Uses objects and classes. |
+Uses objects and classes.
 
 ## My choice
 **Chosen language:** TODO
