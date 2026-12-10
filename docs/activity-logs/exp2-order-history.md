@@ -20,9 +20,6 @@ Errors, sources, surprises:
 
 DEBRIEF
 What actually happened?
-
 What did you learn?
-
 What would you tell another developer so they do not have to rediscover this?
-
 What should you try next? Test order history in Experiment 2.
