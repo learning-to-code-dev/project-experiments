@@ -49,7 +49,7 @@ def change_status(order, action):
         action + ": " + old_status + " -> " + new_status
     )
 
-    print(order, new_status)
+    print(action, "not allowed for", old_status)
 
 
 # Order 1001
