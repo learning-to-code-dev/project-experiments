@@ -5,12 +5,12 @@ How to run
 Open terminal in this folder and type python main.py
 
 Expected and Actual:
-
 Test Expected	Actual
 Pay order Paid Paid
 Ship order	Shipped	Shipped
 Deliver order	Delivered	Delivered
 Refund order	Refunded	Refunded
 Wrong action	Rejected	Rejected
+
 Result:
-The program checks order statuses and rejects wrong actions.
+The program checks order statuses and rejects wrong actions. I also tested different actions to make sure the rules work.
