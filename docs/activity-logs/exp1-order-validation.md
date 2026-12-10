@@ -5,6 +5,8 @@
 ## NOTES
 Use whatever helps: commands, code, errors, screenshots, links, observations, questions, diagrams, "this was weird," or things you want to remember.
 
+I had problems with some conditions. The program did not always check the order status correctly. I had to change the conditions and test the actions again. After fixing the code, the program worked better.
+
 ### Plan (due Thu Dec 3)
 - Question this experiment answers: Can Python check order statuses and stop wrong actions?
 - What I will implement: A small program that creates orders and checks if an action is allowed for the current status.
