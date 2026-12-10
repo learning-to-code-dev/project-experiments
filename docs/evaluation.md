@@ -18,17 +18,17 @@ How did each of my three candidates handle it? Mark what I tested and what I onl
 TODO
 
 ## What I learned
-- About the language: TODO
-- What changed in my learning map: TODO
+- About the language: How to use functions, conditions, lists and dictionaries.
+- What changed in my learning map: I understood better how Python uses indentation and how dictionaries store data.
 - Assumptions that turned out wrong: TODO
 
 ## Recommendation
 Does the evidence support or reject my original choice? Every claim should trace to a result or a source.
-TODO
+I still recommend Python. My experiments showed that it can handle the main order rules. 
 
 ## Tested vs. not tested
-- What the experiments showed: TODO
-- What they did not show: TODO
+- What the experiments showed: Python can check status changes and save order history.
+- What they did not show: I did not test a large number of orders or every possible situation. I also did not run the same experiments in C# and JavaScript.
 
 ## If I used AI
 (Only if I used AI. Otherwise write "I did not use AI.")
