@@ -1,5 +1,5 @@
 [Language] Activity Log [2]: [Order History]
-Date: 12/3/2026
+Date: 12/8/2026
 
 NOTES
 Use whatever helps: commands, code, errors, screenshots, links, observations, questions, diagrams, "this was weird," or things you want to remember.
@@ -21,6 +21,13 @@ Boundary / near-miss	cancel on Placed	Order becomes Cancelled
 
 Invalid / conflicting	ship on Placed	Action rejected
 
+Results (due Tue Dec 8)
+
+Code location and how to run: experiments/exp1-order-validation/main.py and run: python main.py
+
+Actual results next to expected:
+
+Errors, sources, surprises:
 
 DEBRIEF
 
