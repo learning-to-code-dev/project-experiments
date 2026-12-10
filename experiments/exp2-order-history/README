@@ -10,5 +10,6 @@ Pay and ship	History saved	History saved
 Wrong action	Not saved	Not saved
 Return order	Returned	Returned
 Order history	4 entries	4 entries
+
 Result:
-The program saves successful changes in a list.
+The program saves successful changes in a list. It does not save actions that are rejected.
