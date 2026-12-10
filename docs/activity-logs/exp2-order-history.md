@@ -30,6 +30,7 @@ Code location and how to run: experiments/exp2-order-history/main.py. How to run
 Actual results next to expected: Expected results are listed above. Actual results must be confirmed by running the program.
 
 Errors, sources, surprises: Were problems saving the order history. I was not sure how to add new information to a list. I tried using append() and tested the program again. After fixing the code, successful changes appeared in the history.
+Program showed an IndentationError. It was a problem with the spaces in my code. Python needs correct indentation. I fixed the spaces and tried again.
 
 DEBRIEF
 
