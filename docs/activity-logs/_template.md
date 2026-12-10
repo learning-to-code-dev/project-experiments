@@ -19,11 +19,11 @@ Use whatever helps: commands, code, errors, screenshots, links, observations, qu
 
 ### Results (due Tue Dec 8)
 - Code location and how to run: experiments/exp1-order-validation/main.py and run: python main.py
-- Actual results next to expected: To be filled in after running the program.
-- Errors, sources, surprises: To be filled in after testing.
+- Actual results next to expected: 
+- Errors, sources, surprises: 
 
 ## DEBRIEF
-1. What actually happened? To be filled in after running the experiment.
-2. What did you learn? To be filled in after testing.
-3. What would you tell another developer so they do not have to rediscover this? To be filled in after testing.
+1. What actually happened? 
+2. What did you learn? 
+3. What would you tell another developer so they do not have to rediscover this? 
 4. What should you try next? Test order history in Experiment 2.
