@@ -16,4 +16,4 @@ The goal is to create a program that manages order statuses, prevents wrong acti
 **How to run a program in it** (command, once you have it working): python filename.py
 
 ## Do I plan to use AI?
-Yes. I used ChatGPT as a tutor for advice and explanations. See docs/ai-log.md.
+Yes. I used ChatGPT as a tutor for advice and explanations and as a source. See docs/ai-log.md.
