@@ -7,6 +7,10 @@ Every row needs at least one experiment. Plan at least two experiments.
 |---|---|---|
 | New order starts as Placed | 1 | Create new order |
 | All correct status changes work | 1 | Pay, ship, deliver, cancel, refund |
+| Wrong actions are rejected | 1 | Ship on Placed |
+| Successful changes are saved in history | 2 | Pay and ship |
+| Wrong actions are not saved in history | 2 | Try an invalid action |
+| Add a new status Returned | 2 | Test Returned status |
 
 ## Experiments
 | # | Question it answers | Folder |
