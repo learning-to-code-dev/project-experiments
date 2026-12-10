@@ -1,37 +1,78 @@
-status = "Placed"
-history = []
+orders = {
+    1001: "Placed",
+    1002: "Placed",
+    1003: "Placed"
+}
 
-def change_status(action):
-  global status
+history = {
+    1001: [],
+    1002: [],
+    1003: []
+}
 
-old_status = status
+def change_status(order, action):
 
- if action == "pay" and status == "Placed":
-    status = "Paid"
+    if order not in orders:
+        print("Unknown order")
+        return
 
-elif action == "ship" and status == "Paid":
-     status = "Shipped"
+    old_status = orders[order]
 
-elif action == "deliver" and status == "Shipped":
-    status = "Delivered"
+    if action == "pay" and old_status == "Placed":
+        new_status = "Paid"
 
-elif action == "return" and status == "Delivered":
-      status = "Returned"
+    elif action == "ship" and old_status == "Paid":
+        new_status = "Shipped"
 
- else:
-    print("Action not allowed")
-    return
+    elif action == "deliver" and old_status == "Shipped":
+        new_status = "Delivered"
 
-history.append(action + ": " + old_status + " -> " + status)
-print(status)
+    elif action == "cancel" and old_status == "Placed":
+        new_status = "Cancelled"
+
+    elif action == "cancel" and old_status == "Paid":
+        new_status = "Refunded"
+
+    elif action == "refund" and old_status == "Delivered":
+        new_status = "Refunded"
+
+    elif action == "return" and old_status == "Delivered":
+        new_status = "Returned"
+
+    else:
+        print("Action not allowed")
+        return
+
+    orders[order] = new_status
+
+    history[order].append(
+        action + ": " + old_status + " -> " + new_status
+    )
+
+    print(order, new_status)
 
 
-change_status("pay")
-change_status("ship")
-change_status("cancel")
-change_status("deliver")
-change_status("return")
+# Order 1001
+change_status(1001, "pay")
+change_status(1001, "ship")
+change_status(1001, "cancel")
+change_status(1001, "deliver")
+change_status(1001, "refund")
 
-print("History:")
-for item in history:
-    print(item)
+# Order 1002
+change_status(1002, "cancel")
+change_status(1002, "pay")
+
+# Order 1003
+change_status(1003, "pay")
+change_status(1003, "ship")
+change_status(1003, "deliver")
+change_status(1003, "return")
+
+print("\nOrder history:")
+
+for order in history:
+    print(order, history[order])
+
+print("\nFinal orders:")
+print(orders)
