@@ -4,12 +4,12 @@
 
 ## Scenario
 **Scenario number and name:** Scenario number and name: 5 - Order Lifecycle: Keep an order's status changes valid.
-The goal is to create a program that manages order statuses, prevents invalid status changes, and records the history of successful changes.
+The goal is to create a program that manages order statuses, prevents wrong actions and saves order history.
 
 ## Three candidate languages
-1. Python: Simple syntax and easy readability. Classes and conditions can be used to manage order statuses and validate transitions.
-2. C#: Supports object-oriented programming. Its type system can help ensure that orders follow valid status transitions.
-3. Commonly used for web applications. Objects, classes, and validation functions can help prevent invalid order transitions.
+1. Python: Simple syntax and easy to read. Classes and conditions can manage order statuses.
+2. C#: Supports object-oriented programming. Its type system can help prevent some mistakes.
+3. JavaScript: Commonly used for web applications. Objects and conditions can manage order statuses.
 
 ## My choice (Thu Dec 3)
 **Chosen language:** Python.
