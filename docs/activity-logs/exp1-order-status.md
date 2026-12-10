@@ -19,11 +19,11 @@ Use whatever helps: commands, code, errors, screenshots, links, observations, qu
 
 ### Results (due Tue Dec 8)
 - Code location and how to run: experiments/exp1-order-validation/main.py and run: python main.py
-- Actual results next to expected: 
-- Errors, sources, surprises: 
+- Actual results next to expected: The expected output is listed in the README. Actual results must be confirmed by running the program.
+- Errors, sources, surprises: To be completed after running.
 
 ## DEBRIEF
-1. What actually happened? 
-2. What did you learn? 
-3. What would you tell another developer so they do not have to rediscover this? 
-4. What should you try next? Test order history in Experiment 2.
+1. What actually happened? To be completed after running.
+2. What did you learn? I learned how to use if/else to check order statuses.
+3. What would you tell another developer so they do not have to rediscover this? Check the current status before changing it.
+4. What should you try next? Test how Python saves order history.
