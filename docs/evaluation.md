@@ -15,7 +15,8 @@ Both experiments worked after I fixed some mistakes. Python allowed correct stat
 
 ## Which part of the scenario put the most pressure on the language?
 How did each of my three candidates handle it? Mark what I tested and what I only read in the docs.
-TODO
+Python: I tested it with my two experiments. It worked after I fixed some mistakes.C#: I only researched it. Its static types and enums can help check order statuses. JavaScript: I only researched it. 
+It can use objects and conditions to manage order statuses. I did not run the experiments in C# or JavaScript.
 
 ## What I learned
 - About the language: I learned how to use functions, conditions, lists and dictionaries. I also learned how Python checks different conditions before changing an order status.
