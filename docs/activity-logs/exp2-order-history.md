@@ -5,11 +5,12 @@ NOTES
 Use whatever helps: commands, code, errors, screenshots, links, observations, questions, diagrams, "this was weird," or things you want to remember.
 
 Plan (due Thu Dec 3)
-Question this experiment answers: 
 
-What I will implement: 
+Question this experiment answers: Can Python save order history correctly?
 
-Requirements it covers (see docs/coverage.md): 
+What I will implement:  A program that saves successful order changes and keeps the old and new status.
+
+Requirements it covers (see docs/coverage.md): Save successful changes in history, save the action, old status, and new status, do not save failed actions, and add a new status called Returned.
 
 Test cases, with expected results written BEFORE running:
 
