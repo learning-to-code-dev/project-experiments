@@ -20,7 +20,7 @@ Use whatever helps: commands, code, errors, screenshots, links, observations, qu
 ### Results (due Tue Dec 8)
 - Code location and how to run: experiments/exp1-order-validation/main.py and run: python main.py
 - Actual results next to expected: The expected output is listed in the README. Actual results must be confirmed by running the program.
-- Errors, sources, surprises: At first, I had a problem with the order status. The program did not always change the status correctly. I checked my if/else conditions and found a mistake. I fixed it and tried again. After that, the program worked better and rejected wrong actions.
+- Errors, sources, surprises: At first, was problem with the order status. The program did not always change the status correctly. I checked my if/else conditions and found a mistake. I fixed it and tried again. After that, the program worked better and rejected wrong actions.
 
 ## DEBRIEF
 1. What actually happened? To be completed after running.
