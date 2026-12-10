@@ -25,7 +25,7 @@ Invalid / conflicting: ship on Placed, No history entry
 
 Results (due Tue Dec 8)
 
-Code location and how to run: experiments/exp1-order-validation/main.py and run: python main.py
+Code location and how to run: experiments/exp2-order-history/main.py. How to run: python main.py
 
 Actual results next to expected:
 
