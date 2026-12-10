@@ -1,1 +1,40 @@
+orders = {
+    1001: "Placed",
+    1002: "Placed"
+}
 
+def change_status(order, action):
+  status = orders[order]
+
+  if action == "pay" and status == "Placed":
+    orders[order] = "Paid"
+
+  elif action == "ship" and status == "Paid":
+    orders[order] = "Shipped"
+
+  elif action == "deliver" and status == "Shipped":
+    orders[order] = "Delivered"
+
+  elif action == "cancel" and status == "Placed":
+    orders[order] = "Cancelled"
+
+  elif action == "cancel" and status == "Paid":
+    orders[order] = "Refunded"
+
+  elif action == "refund" and status == "Delivered":
+    orders[order] = "Refunded"
+
+  else:
+    print("Action not allowed")
+    return
+
+  print(order, orders[order])
+
+
+change_status(1001, "pay")
+change_status(1001, "ship")
+change_status(1001, "deliver")
+change_status(1001, "refund")
+change_status(1002, "ship")
+
+print(orders)
