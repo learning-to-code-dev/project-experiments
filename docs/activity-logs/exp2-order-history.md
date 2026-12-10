@@ -13,6 +13,15 @@ Requirements it covers (see docs/coverage.md):
 
 Test cases, with expected results written BEFORE running:
 
+Case type	Input	Expected
+
+Normal	pay to ship	Order becomes Shipped
+
+Boundary / near-miss	cancel on Placed	Order becomes Cancelled
+
+Invalid / conflicting	ship on Placed	Action rejected
+
+
 DEBRIEF
 
 What actually happened?
