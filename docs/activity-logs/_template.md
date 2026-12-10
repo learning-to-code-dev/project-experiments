@@ -1,14 +1,14 @@
 # [Language] Activity Log [#]: [Experiment name]
 
-**Date:** 12/9/2026
+**Date:** 12/3/2026
 
 ## NOTES
 Use whatever helps: commands, code, errors, screenshots, links, observations, questions, diagrams, "this was weird," or things you want to remember.
 
 ### Plan (due Thu Dec 3)
-- Question this experiment answers:
-- What I will implement:
-- Requirements it covers (see docs/coverage.md):
+- Question this experiment answers: Can Python check order statuses and stop wrong actions?
+- What I will implement: A small program that creates orders and checks if an action is allowed for the current status.
+- Requirements it covers (see docs/coverage.md): New orders start as Placed, Correct status changes, and Wrong actions are rejected.
 - Test cases, with expected results written BEFORE running:
 
 | Case type | Input | Expected |
