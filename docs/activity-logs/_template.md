@@ -13,9 +13,9 @@ Use whatever helps: commands, code, errors, screenshots, links, observations, qu
 
 | Case type | Input | Expected |
 |---|---|---|
-| Normal |  |  |
-| Boundary / near-miss |  |  |
-| Invalid / conflicting |  |  |
+| Normal | pay to ship | Order becomes Shipped |
+| Boundary / near-miss | cancel on Placed | Order becomes Cancelled |
+| Invalid / conflicting | ship on Placed | Action rejected |
 
 ### Results (due Tue Dec 8)
 - Code location and how to run:
