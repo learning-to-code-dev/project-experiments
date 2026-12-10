@@ -1,0 +1,24 @@
+Experiment 2: Order History
+Question it answers:
+
+Can Python record successful order status changes and keep a history of them?
+
+Requirements it covers:
+
+Update the current order status.
+Save successful status changes.
+Reject invalid actions.
+Display the order history.
+How to run
+python experiment_2.py
+Results
+
+Case	Input	Expected	Actual	Match?
+1	pay	Paid	Paid	Yes
+2	ship	Shipped	Shipped	Yes
+3	cancel (Shipped)	Rejected	Action not allowed	Yes
+4	deliver	Delivered	Delivered	Yes
+5	return	Returned	Returned	Yes
+
+Unresolved errors and what remains untested
+No unresolved errors were identified in these test cases. Testing with multiple orders, database storage, and real customer transactions was not performed.
