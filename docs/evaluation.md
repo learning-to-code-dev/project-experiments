@@ -2,12 +2,16 @@
 
 ## Results
 Summary table per experiment is in each experiment's README. Here: what held up across them.
-TODO
+Both experiments worked after I fixed some mistakes. Python allowed correct status changes, rejected wrong actions and saved order history.
 
 ## Requirements: tested, passed, failed, or not tested
 | Requirement | Experiment | Result |
 |---|---|---|
-| TODO |  |  |
+| Correct status changes | 1 | 	Passed |
+| Wrong actions rejected | 1 | 	Passed |
+| Cancel and refund | 1 | 	Passed |
+| Save order history | 2 | 	Passed |
+| Failed actions not saved | 2 | 	Passed |
 
 ## Which part of the scenario put the most pressure on the language?
 How did each of my three candidates handle it? Mark what I tested and what I only read in the docs.
