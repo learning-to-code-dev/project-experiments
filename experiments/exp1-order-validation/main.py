@@ -4,37 +4,54 @@ orders = {
 }
 
 def change_status(order, action):
-  status = orders[order]
 
-  if action == "pay" and status == "Placed":
-    orders[order] = "Paid"
+    if order not in orders:
+        print("Unknown order")
+        return
 
-  elif action == "ship" and status == "Paid":
-    orders[order] = "Shipped"
+    status = orders[order]
 
-  elif action == "deliver" and status == "Shipped":
-    orders[order] = "Delivered"
+    if action == "pay" and status == "Placed":
+        orders[order] = "Paid"
 
-  elif action == "cancel" and status == "Placed":
-    orders[order] = "Cancelled"
+    elif action == "ship" and status == "Paid":
+        orders[order] = "Shipped"
 
-  elif action == "cancel" and status == "Paid":
-    orders[order] = "Refunded"
+    elif action == "deliver" and status == "Shipped":
+        orders[order] = "Delivered"
 
-  elif action == "refund" and status == "Delivered":
-    orders[order] = "Refunded"
+    elif action == "cancel" and status == "Placed":
+        orders[order] = "Cancelled"
 
-  else:
-    print("Action not allowed")
-    return
+    elif action == "cancel" and status == "Paid":
+        orders[order] = "Refunded"
 
-  print(order, orders[order])
+    elif action == "refund" and status == "Delivered":
+        orders[order] = "Refunded"
+
+    elif action not in ["pay", "ship", "deliver", "cancel", "refund"]:
+        print("Unknown action")
+        return
+
+    else:
+        print("Action not allowed")
+        return
+
+    print(order, orders[order])
 
 
+# Tests
 change_status(1001, "pay")
 change_status(1001, "ship")
 change_status(1001, "deliver")
 change_status(1001, "refund")
-change_status(1002, "ship")
+change_status(1001, "pay")
 
+change_status(1002, "cancel")
+change_status(1002, "pay")
+
+change_status(9999, "pay")
+change_status(1001, "teleport")
+
+print("\nFinal orders:")
 print(orders)
