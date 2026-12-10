@@ -3,7 +3,8 @@
 **Repo link:** https://github.com/learning-to-code-dev/project-experiments
 
 ## Scenario
-**Scenario number and name:** TODO
+**Scenario number and name:** Scenario number and name: 5 - Order Lifecycle: Keep an order's status changes valid.
+The goal is to create a program that manages order statuses, prevents invalid status changes, and records the history of successful changes.
 
 ## Three candidate languages
 1. TODO
