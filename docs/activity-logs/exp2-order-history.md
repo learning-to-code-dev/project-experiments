@@ -19,9 +19,9 @@ Case type	Input	Expected
 
 Normal: pay to ship, 2 history entries
 
-Boundary / near-miss	cancel on Placed	Order becomes Cancelled
+Boundary / near-miss: pay to ship to deliver, 3 history entries
 
-Invalid / conflicting	ship on Placed	Action rejected
+Invalid / conflicting: ship on Placed, No history entry
 
 Results (due Tue Dec 8)
 
