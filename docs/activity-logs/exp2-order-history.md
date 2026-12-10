@@ -5,6 +5,8 @@ Date: 12/8/2026
 NOTES
 Use whatever helps: commands, code, errors, screenshots, links, observations, questions, diagrams, "this was weird," or things you want to remember.
 
+ I had an indentation error in my code. I also needed to check that rejected actions were not saved in history. I fixed the code and ran the program again. After that, the history worked correctly.
+
 Plan (due Thu Dec 3)
 
 Question this experiment answers: Can Python save order history correctly?
