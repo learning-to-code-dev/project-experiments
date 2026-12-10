@@ -1,6 +1,6 @@
 # [Language] Activity Log [#]: [Experiment name]
 
-**Date:**
+**Date:** 12/9/2026
 
 ## NOTES
 Use whatever helps: commands, code, errors, screenshots, links, observations, questions, diagrams, "this was weird," or things you want to remember.
