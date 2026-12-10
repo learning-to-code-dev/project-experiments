@@ -17,7 +17,7 @@ Test cases, with expected results written BEFORE running:
 
 Case type	Input	Expected
 
-Normal	pay to ship	Order becomes Shipped
+Normal: pay to ship, 2 history entries
 
 Boundary / near-miss	cancel on Placed	Order becomes Cancelled
 
